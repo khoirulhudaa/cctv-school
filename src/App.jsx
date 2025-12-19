@@ -7,12 +7,17 @@ function App() {
       <div className="min-h-screen flex-1 flex flex-col h-screen md:overflow-hidden md:flex-row">
         <div className="relative h-[85vh] md:h-[100vh] w-full md:w-[64%] p-3 md:p-6 flex flex-col">
           <div className="flex-1 bg-gray-900 rounded-3xl shadow-2xl overflow-hidden relative border-4 border-gray-700">
-            <img
-              src={cctvImage}
-              alt="CCTV Live Feed"
-              className="w-full h-full object-cover"
-            />
+            <div className="w-full h-full z-[444] absolute bg-black/10">
 
+            </div>
+            <iframe
+              src="https://www.youtube.com/embed/IojQ4gZB4rw?autoplay=1&mute=1&loop=1&controls=0&playlist=IojQ4gZB4rw"
+              className="w-full h-full scale-[2]"
+              frameBorder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowFullScreen
+              title="CCTV Live Feed - Gerbang Masuk"
+            />
             {/* Overlay Info */}
             <div className="absolute top-0 left-0 right-0 bg-gradient-to-b from-black/70 to-transparent p-5">
               <div className="w-[92%] mt-4 mx-auto flex justify-between items-start">
